@@ -2,7 +2,7 @@ public class Produto {
 
     private static int proximoId = 1;
 
-    //Private serve para o encapsulamento
+    // Private serve para o encapsulamento
     private int id;
     private String nome;
     private String peca_roupa;
@@ -12,17 +12,15 @@ public class Produto {
     private double preco;
     private int quantidade;
 
-
-    //Construtor vazio, boa prática e para quando usarmos framework
+    // Construtor vazio, boa prática e para quando usarmos framework
     public Produto() {
     }
 
-    //Construtor com paramêtros
+    // Construtor com parâmetros
     public Produto(String nome, String peca_roupa, String marca, String tamanho,
                    String cor, double preco, int quantidade) {
 
-        //Usado para diferenciar o atributo da classe do paramêtro do método ou construr
-
+        // this diferencia o atributo da classe do parâmetro do construtor
         this.id = proximoId++;
         this.nome = nome;
         this.peca_roupa = peca_roupa;
@@ -33,6 +31,7 @@ public class Produto {
         this.quantidade = quantidade;
     }
 
+    // Construtor usado para pesquisar/remover por ID
     public Produto(int id) {
         this.id = id;
     }
@@ -48,8 +47,9 @@ public class Produto {
     public String getPeca_roupa() {
         return peca_roupa;
     }
-    public void setPeca_roupa(String peca_roupa) {
 
+    public void setPeca_roupa(String peca_roupa) {
+        this.peca_roupa = peca_roupa;
     }
 
     public String getNome() {
