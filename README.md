@@ -1,8 +1,6 @@
-# Controle de Estoque de Roupas (Projeto A3)
+# Controle de Estoque de Roupas (Projeto Faculdade)
 
 Sistema em Java para controlar o estoque de uma loja de roupas, com interface por janelas (`JOptionPane`). Permite cadastrar, pesquisar, atualizar, remover e listar produtos.
-
-Projeto desenvolvido em dupla na faculdade (Projeto A3) com [Ygor Tavares](https://github.com/Ygoortg). A versão dele está em [Gerenciamento-de-estoque](https://github.com/Ygoortg/Gerenciamento-de-estoque).
 
 ## Funcionalidades
 
