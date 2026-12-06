@@ -4,9 +4,6 @@ Sistema em Java para controlar o estoque de uma loja de roupas, com interface po
 
 ![Menu do sistema de estoque](menu.png)
 
-
-Projeto desenvolvido em dupla na faculdade com [Ygor Tavares](https://github.com/Ygoortg). A versão dele está em [Gerenciamento-de-estoque](https://github.com/Ygoortg/Gerenciamento-de-estoque).
-
 ## Funcionalidades
 
 - Inserir produto (nome, peça, marca, tamanho, cor, preço e quantidade)
@@ -14,42 +11,41 @@ Projeto desenvolvido em dupla na faculdade com [Ygor Tavares](https://github.com
 - Atualizar nome e preço
 - Remover produto
 - Listar todos os produtos
-- Validação das entradas: texto vazio, números inválidos, valores menores ou iguais a zero e opção fora da lista são tratados, e o botão Cancelar não trava o programa
+- Validar entradas: texto vazio, números inválidos, valores menores ou iguais a zero e opções fora da lista são tratados; Cancelar não trava o programa
 
 ## Tecnologias e conceitos
 
 - Java e `javax.swing.JOptionPane`
-- Programação orientada a objetos: classe de modelo, interface e implementação
-- Encapsulamento (atributos privados com getters e setters)
-- Array dinâmico implementado manualmente no repositório (crescimento do array e remoção com deslocamento de elementos)
+- Programação orientada a objetos: modelo, interface e implementação
+- Encapsulamento com atributos privados, getters e setters
+- Array dinâmico implementado manualmente no repositório
 
 ## Estrutura
 
 | Arquivo | Responsabilidade |
 |---|---|
-| `Produto.java` | Modelo: dados do produto e geração automática de ID |
-| `ProdutoCRUD.java` | Interface com as operações do sistema |
+| `Produto.java` | Modelo do produto e geração automática de ID |
+| `ProdutoCRUD.java` | Interface que define as operações |
 | `ProdutoRepository.java` | Implementação do CRUD em memória |
 | `Principal.java` | Menu e interação com o usuário |
 
 ## Como executar
 
-É preciso ter o JDK instalado.
+É necessário ter o JDK instalado. Na pasta do projeto, execute:
 
 ```bash
-git clone https://github.com/silas24y-afk/Controle-de-estoque-java.git
-cd Controle-de-estoque-java
 javac -encoding UTF-8 *.java
 java Principal
 ```
 
-## Limitações conhecidas
+O programa usa janelas gráficas, portanto precisa ser executado em um ambiente com interface gráfica.
 
-- Os dados ficam apenas na memória e são perdidos ao fechar o programa.
+## Colaboração e contribuição
+
+Projeto acadêmico desenvolvido em dupla com **Ygor Tavares** (GitHub: [@Ygoortg](https://github.com/Ygoortg)). O projeto foi construído em colaboração; as contribuições incluem a implementação e organização do sistema de controle de estoque. Os commits do repositório registram as alterações feitas por cada colaborador.
+
+## Limitações e melhorias futuras
+
+- Os produtos ficam apenas em memória e são perdidos ao encerrar o programa.
 - Não há testes automatizados.
-
-## Próximos passos
-
-- Salvar os dados em arquivo ou banco
-- Organizar o código em pacotes (`modelo`, `repositorio`, `main`)
-- Adicionar testes com JUnit
+- Melhorias possíveis: persistência em arquivo ou banco de dados, organização em pacotes e testes com JUnit.
