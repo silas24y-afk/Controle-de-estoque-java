@@ -4,6 +4,9 @@ Sistema em Java para controlar o estoque de uma loja de roupas, com interface po
 
 ![Menu do sistema de estoque](menu.png)
 
+
+Projeto desenvolvido em dupla na faculdade com [Ygor Tavares](https://github.com/Ygoortg). A versão dele está em [Gerenciamento-de-estoque](https://github.com/Ygoortg/Gerenciamento-de-estoque).
+
 ## Funcionalidades
 
 - Inserir produto (nome, peça, marca, tamanho, cor, preço e quantidade)
