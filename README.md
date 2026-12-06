@@ -2,6 +2,8 @@
 
 Sistema em Java para controlar o estoque de uma loja de roupas, com interface por janelas (`JOptionPane`). Permite cadastrar, pesquisar, atualizar, remover e listar produtos.
 
+![Menu do sistema de estoque](menu.png)
+
 ## Funcionalidades
 
 - Inserir produto (nome, peça, marca, tamanho, cor, preço e quantidade)
